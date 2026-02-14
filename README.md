@@ -1,1 +1,0 @@
-# chom2maru.github.io
